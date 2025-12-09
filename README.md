@@ -9,6 +9,6 @@ pushed by git code-
 6)git add.(inserts all files and folder)
 7)git push --set-upstream main main
 
-<!-- 
-happy to see these changes
-lets adds these 2 line using git -->
+ 
+--happy to see these changes
+lets adds these 2 line using git 
